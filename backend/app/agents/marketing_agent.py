@@ -447,6 +447,19 @@ Campaign Type: {campaign_type}
 Channel: {channel}
 
 Generate a personalized marketing message.
+Generate a REAL customer-facing marketing message.
+
+Do not use placeholders.
+
+Do not write:
+[Customer Name]
+[Product Name]
+[X Website Link]
+
+Assume:
+Brand = Xeno
+
+Create a complete message ready to send.
 
 Keep it concise and engaging.
 """
