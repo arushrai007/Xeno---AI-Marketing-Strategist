@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:800"http://34.207.234.111:8000';
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://34.207.234.111:8000';
 
 export const api = {
   getCustomerStats: () => fetch(`${BASE_URL}/api/customers/stats`).then(r => r.json()),
