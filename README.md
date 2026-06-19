@@ -1,4 +1,4 @@
-# Xeno AI Marketing Strategist
+# AI Marketing Strategist
 
 ## What This Is
 An AI-native marketing platform. Not a CRM. Not a chatbot.
